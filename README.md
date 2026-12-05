@@ -26,3 +26,8 @@ Product Backlog construído com base na análise funcional da aplicação web [P
 | **US10** | **Como** utilizador da plataforma, **quero** gerir a minha lista de amigos e trocar mensagens no chat, **para** comunicar e convidar outros jogadores. | O utilizador consegue aceder às secções `/en/friends` e `/en/chat` para visualizar contactos e enviar mensagens. |
 | **US11** | **Como** utilizador da plataforma, **quero** explorar a loja para adquirir avatares, emojis ou moedas virtuais, **para** personalizar o meu perfil durante as partidas. | A partir de `/en/shop` (e respetivas subsecções `/avatars`, `/emojis`, `/virtual-coins`), o utilizador visualiza os itens disponíveis para personalização. |
 | **US12** | **Como** jogador, **quero** alternar entre o Battleship e outros jogos disponíveis na plataforma, **para** experimentar diferentes modos de jogo sem sair do site. | A navegação da plataforma permite aceder diretamente a outros jogos (ex.: `/en/tic-tac-toe`, `/en/connect4`, `/en/chess`) a partir do menu/lista de jogos. |
+
+
+## Notas sobre a User stories:
+ -Na US08, para criar um torneio é preciso fazer o login em cada teste. Pelo que foi criado um email teste BattleshipLETI129785.Teste@outlook.pt com password Battleship#teste129785
+Para usar estes termos corretamente em cada run do teste, foi preciso ir a Run Configurations e em Environment variables e colocar o email e a password lá.

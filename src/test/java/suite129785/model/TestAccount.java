@@ -6,7 +6,7 @@ package suite129785.model;
  * <p>As credenciais são lidas das variáveis de ambiente {@code PAPERGAMES_EMAIL}
  * e {@code PAPERGAMES_PASSWORD}, para não ficarem no código nem no repositório.</p>
  *
- * <p>O método {@link #toString()} não mostra o email nem a password: o Allure
+ * <p>O {@link #toString()} não mostra o email nem a password: o Allure
  * regista os parâmetros dos métodos {@code @Step} no relatório, que é publicado
  * no GitHub, e assim as credenciais nunca lá aparecem.</p>
  *

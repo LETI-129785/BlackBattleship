@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6642","testShop()","","Sun Dec 06 23:32:58 WET 2026","passed","Sun Dec 06 23:33:04 WET 2026","","suite129793.tests.UserStory11SelenideTest","suite129793.tests.UserStory11SelenideTest","testShop"
+"","9186","testGameNavigation()","","Sun Dec 06 23:33:04 WET 2026","passed","Sun Dec 06 23:33:14 WET 2026","","suite129793.tests.UserStory12SelenideTest","suite129793.tests.UserStory12SelenideTest","testGameNavigation"
+"","7803","testFriendsAndChat()","","Sun Dec 06 23:32:50 WET 2026","passed","Sun Dec 06 23:32:57 WET 2026","","suite129793.tests.UserStory10SelenideTest","suite129793.tests.UserStory10SelenideTest","testFriendsAndChat"
+"","4816","testMatchHistory()","","Sun Dec 06 23:33:14 WET 2026","passed","Sun Dec 06 23:33:18 WET 2026","","suite129793.tests.UserStory9SelenideTest","suite129793.tests.UserStory9SelenideTest","testMatchHistory"

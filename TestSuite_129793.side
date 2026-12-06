@@ -1,0 +1,312 @@
+{
+  "id": "69e08a55-4d63-4d8c-860a-2aa417335773",
+  "version": "2.0",
+  "name": "TestSuite_129793",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "d9196fe5-fd89-48ba-814d-867a088e05f9",
+    "name": "UserStoryTest9",
+    "commands": [{
+      "id": "abfa7632-2524-4c01-ae88-e22567f2ea10",
+      "comment": "Aceder à página do Battleship.",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4db0374a-83f2-4d20-ac48-1206d82d2286",
+      "comment": "Definir as dimensões da janela do navegador.",
+      "command": "setWindowSize",
+      "target": "550x692",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7438c202-83cf-4bb0-b8fe-f55644505974",
+      "comment": "\tAceder ao histórico de partidas de Battleship.",
+      "command": "open",
+      "target": "/en/match-history?gameType=Battleships",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1bc26e5-f063-49e6-b0f1-652da78aa636",
+      "comment": "Verificar se o título History é apresentado corretamente.",
+      "command": "assertText",
+      "target": "css=.mb-0",
+      "targets": [
+        ["css=.mb-0", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'History')]", "xpath:innerText"]
+      ],
+      "value": "History"
+    }]
+  }, {
+    "id": "2fd9be13-125b-4af7-9523-b650d5d7e192",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "25344478-f96d-487a-97cb-8b2ff11126d8",
+      "comment": "Aceder à página da lista de amigos.",
+      "command": "open",
+      "target": "/en/friends",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6aa1030d-243a-4164-abe2-2ab39599f0c8",
+      "comment": "Definir as dimensões da janela do navegador.",
+      "command": "setWindowSize",
+      "target": "763x500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9d4967f2-e480-4556-863e-bfdadbc9c530",
+      "comment": "Verificar se o título Friends é apresentado corretamente",
+      "command": "assertText",
+      "target": "css=.mb-0",
+      "targets": [
+        ["css=.mb-0", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Friends')]", "xpath:innerText"]
+      ],
+      "value": "Friends"
+    }, {
+      "id": "dade5e55-94d9-4ee3-bf1b-d605593fd02b",
+      "comment": "Aceder à página de chat da plataforma.",
+      "command": "open",
+      "target": "/en/chat",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "45973a2d-9ded-49fc-bf82-6606c81fe2cf",
+      "comment": "Verificar se é apresentada a mensagem para adicionar amigos e iniciar conversas.",
+      "command": "assertText",
+      "target": "css=.lead",
+      "targets": [
+        ["css=.lead", "css:finder"],
+        ["xpath=//p", "xpath:position"],
+        ["xpath=//p[contains(.,'Add friends to start chatting! Invite your friends or browse our community and send friend requests to make new connections.')]", "xpath:innerText"]
+      ],
+      "value": "Add friends to start chatting! Invite your friends or browse our community and send friend requests to make new connections."
+    }]
+  }, {
+    "id": "ad11e9b0-f2c3-4b39-8368-c866ce7a48b7",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "942167d2-f464-4f06-a869-67d0c0320315",
+      "comment": "Aceder à loja da plataforma",
+      "command": "open",
+      "target": "/pt-br/shop",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "808a021a-ddec-4df4-affd-1b6ca59b8498",
+      "comment": "Definir as dimensões da janela do navegador",
+      "command": "setWindowSize",
+      "target": "763x500",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a22cf845-88a8-402e-adde-ce458ae64106",
+      "comment": "Aceder à categoria moedas virtuais",
+      "command": "click",
+      "target": "linkText=Moedas",
+      "targets": [
+        ["linkText=Moedas", "linkText"],
+        ["css=.box-shadow-1:nth-child(1) > .btn", "css:finder"],
+        ["xpath=(//a[contains(@href, '/pt-br/shop/virtual-coins')])[2]", "xpath:href"],
+        ["xpath=//div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Moedas')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "a8a9a965-2fa8-4204-85b1-99c6869a5919",
+      "comment": "Aceder à categoria de moedas virtuais",
+      "command": "click",
+      "target": "css=.xng-breadcrumb-root",
+      "targets": [
+        ["css=.xng-breadcrumb-root", "css:finder"],
+        ["xpath=//nav", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "db92ec5c-5b17-4332-b127-1ffed27484d0",
+      "comment": "Verificar se a categoria de moedas virtuais é apresentada corretamente.",
+      "command": "assertText",
+      "target": "css=.xng-breadcrumb-trail",
+      "targets": [
+        ["css=.xng-breadcrumb-trail", "css:finder"],
+        ["xpath=//li[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Moedas')]", "xpath:innerText"]
+      ],
+      "value": "Moedas"
+    }, {
+      "id": "1c84e23e-07ac-4bd9-bc2e-0899d8632648",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/shop/emojis",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2194ff1c-8325-4527-ab5a-d82caf8789af",
+      "comment": "Aceder à categoria de emojis",
+      "command": "click",
+      "target": "css=.xng-breadcrumb-root",
+      "targets": [
+        ["css=.xng-breadcrumb-root", "css:finder"],
+        ["xpath=//nav", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fee283a8-4a90-4b0f-b552-5abb807d6147",
+      "comment": "Verificar se a categoria de emojis é apresentada corretamente",
+      "command": "assertText",
+      "target": "css=.xng-breadcrumb-trail",
+      "targets": [
+        ["css=.xng-breadcrumb-trail", "css:finder"],
+        ["xpath=//li[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Emojis')]", "xpath:innerText"]
+      ],
+      "value": "Emojis"
+    }, {
+      "id": "646a6949-a67f-4944-86a8-722ef244478d",
+      "comment": "",
+      "command": "open",
+      "target": "/pt-br/shop/avatars",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d084b0f2-b099-48bc-9035-51ee8498186a",
+      "comment": "Verificar se a categoria de avatares é apresentada corretamente",
+      "command": "assertText",
+      "target": "css=.xng-breadcrumb-trail",
+      "targets": [
+        ["css=.xng-breadcrumb-trail", "css:finder"],
+        ["xpath=//li[3]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Monstros')]", "xpath:innerText"]
+      ],
+      "value": "Monstros"
+    }]
+  }, {
+    "id": "4ef081b3-4596-43b0-b94d-8c04daf59567",
+    "name": "UserStoryTest12",
+    "commands": [{
+      "id": "5772b1e0-835d-4c38-953e-a78f1e0c35d6",
+      "comment": "Abrir a página principal",
+      "command": "open",
+      "target": "/pt-br/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2ba33dc6-03e1-4729-b7d2-9ea29c14b80a",
+      "comment": "Definir as dimensões da janela do navegador.",
+      "command": "setWindowSize",
+      "target": "763x669",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "49929686-7117-4165-b623-d42d1426aa37",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.flex-grow-1 > .mdc-icon-button > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.flex-grow-1 > .mdc-icon-button > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6cebe177-d3f3-454f-bf6b-d344b317c91f",
+      "comment": "Abrir o menu lateral da plataforma.",
+      "command": "click",
+      "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "508a245b-62ce-4d00-b981-11f5332df792",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.cdk-focused > .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.cdk-focused > .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2aaca548-c004-41b4-bd4d-a7992d2eab47",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.d-flex:nth-child(1) .me-2 .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.d-flex:nth-child(1) .me-2 .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-notifications-icon-button/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f72a49ec-8a72-45c3-b2cf-3c9b1e3f0b5b",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.d-flex:nth-child(1) .me-2 .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.d-flex:nth-child(1) .me-2 .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-notifications-icon-button/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fb7c08e3-2c02-4fa6-be03-90228c29c92a",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c62aae71-6c8e-4f60-ba02-d979d828b1b2",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "linkText=Sudoku",
+      "targets": [
+        ["linkText=Sudoku", "linkText"],
+        ["css=.nav-item:nth-child(14) > .mat-mdc-tooltip-trigger", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/sudoku')]", "xpath:href"],
+        ["xpath=//li[13]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Sudoku')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "acb72997-3ee0-47d1-8b7f-deb6985c5d9d",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "linkText=Sudoku",
+      "targets": [
+        ["linkText=Sudoku", "linkText"],
+        ["css=.nav-item:nth-child(14) > .mat-mdc-tooltip-trigger", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/sudoku')]", "xpath:href"],
+        ["xpath=//li[13]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Sudoku')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c1c50f32-7c67-4bd2-b6b4-9c8d1f239986",
+      "comment": "Selecionar o jogo da velha.",
+      "command": "click",
+      "target": "linkText=Jogo da Velha",
+      "targets": [
+        ["linkText=Jogo da Velha", "linkText"],
+        ["css=.cdk-focused", "css:finder"],
+        ["xpath=//a[contains(@href, '/pt-br/jogo-da-velha')]", "xpath:href"],
+        ["xpath=//ul[5]/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Jogo da Velha')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "a37026fd-63a3-4fb2-a1fc-605a6ed74054",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["d9196fe5-fd89-48ba-814d-867a088e05f9"]
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}

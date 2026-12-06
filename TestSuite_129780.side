@@ -1,0 +1,253 @@
+{
+  "id": "613ddc83-db76-4952-814c-8deff9b308a7",
+  "version": "2.0",
+  "name": "TestSuite_129780",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "029b07d2-9ea2-48f5-9480-e7aec86e25a1",
+    "name": "US01",
+    "commands": [{
+      "id": "fdd8e110-f260-47e0-a39e-69034e3b47eb",
+      "comment": "Abri a página do jogo Battleship no Paper Games",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "09fc56d4-ec75-4e90-875a-775826d5f742",
+      "comment": "Ajustei o tamanho da janela do navegador para 1212x691",
+      "command": "setWindowSize",
+      "target": "1212x691",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3d2c508e-a7ac-4950-b2a5-853c0057af2b",
+      "comment": "Cliquei na opção de jogo para abrir o ecrã de início ou de nickname",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1f1366ad-326a-47ec-a4af-3cb0286f5915",
+      "comment": "Passei o cursor sobre o botão de jogo",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a9d80940-904e-40ce-a881-d8c3291b3255",
+      "comment": "Retirei o cursor do botão de jogo",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c7248eae-5ff3-4fd0-b2cf-cbbb48cdd016",
+      "comment": "Introduzi o nickname \"santi\" no campo de nome de utilizador",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "santi"
+    }, {
+      "id": "9c699c69-4e46-4a1a-8348-0e06b0282513",
+      "comment": "Cliquei no botão para confirmar o nickname e avançar",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "35b8b957-3c5a-4209-a17a-a84c2ff388df",
+      "comment": "Passei o cursor sobre o botão de confirmação",
+      "command": "mouseOver",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "9fb961f9-7951-4131-80ee-e777dd549daa",
+    "name": "US02",
+    "commands": [{
+      "id": "17548476-3ccf-46aa-8e7b-46ea74e79a46",
+      "comment": "Abri a pagina do jogo Battleship no Paper Games",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ee147fd0-8e63-4300-8657-d4f80757fa36",
+      "comment": "Ajustei o tamanho da janela do navegador para 1802x1032",
+      "command": "setWindowSize",
+      "target": "1802x1032",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5b811147-4f8a-47c2-a8bf-ebea4e647c1f",
+      "comment": "Cliquei na opcao para iniciar partida contra o robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "be78bece-fdf9-4146-8f96-e13361e5d43e",
+      "comment": "Passei o cursor sobre o botao para jogar contra o robot",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "242b3887-ff05-4461-8711-4a2287542574",
+    "name": "US05",
+    "commands": [{
+      "id": "affee76b-8ac7-4ef7-9f14-1b062c19fd86",
+      "comment": "Abri a pagina do jogo Battleship no Paper Games",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7902c72b-643c-4eb9-b5c4-219673482fce",
+      "comment": "Ajustei o tamanho da janela do navegador para 1802x1032  Linha 3 (mouse over):",
+      "command": "setWindowSize",
+      "target": "1802x1032",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b716f9ce-76eb-4efe-a982-b93fa0441d82",
+      "comment": "Passei o cursor sobre o painel principal do jogo",
+      "command": "mouseOver",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c85e57c1-6c0f-4064-8909-e638ed9dc9d2",
+      "comment": "Retirei o cursor do painel principal do jogo",
+      "command": "mouseOut",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "14a48f5a-ae7b-408c-a387-f84ccc47e61c",
+      "comment": "Cliquei para iniciar a partida contra o robot e confirmar a frota posicionada automaticamente",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1d2be993-76b1-4836-b6af-42b1945be5d9",
+      "comment": "Passei o cursor sobre o botao de inicio de partida",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "f4a5305f-f7df-428d-b04c-adb65fb713ef",
+    "name": "US06",
+    "commands": [{
+      "id": "c59e2254-e556-4b23-9d8a-91913ad21070",
+      "comment": "Abri a pagina do jogo Battleship no Paper Games",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a2794a3a-ed59-4609-b216-e1abc2f40689",
+      "comment": "Ajustei o tamanho da janela do navegador para 1802x1032",
+      "command": "setWindowSize",
+      "target": "1802x1032",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7ce24b25-f78c-4059-aaf2-4f16236ee11f",
+      "comment": "Cliquei para iniciar partida contra o robot",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "74cc868e-f751-4b59-a4b1-3b8d11619181",
+      "comment": "Passei o cursor sobre o botao de jogar contra o robot",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fcfc9917-3758-4dab-ae83-5631b7642013",
+      "comment": "Cliquei numa celula da grelha do adversario para efetuar um disparo",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "9031689c-beee-4cbd-bbb2-33e3e98f2cbe",
+      "comment": "Fechei a janela do navegador apos o disparo",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "972ac3bb-553a-4c53-a3a2-582a6a953a38",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/en/battleship"],
+  "plugins": []
+}

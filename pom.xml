@@ -14,7 +14,7 @@
     <maven.compiler.target>21</maven.compiler.target>
     <maven.compiler.source>21</maven.compiler.source>
     <junit.version>5.11.3</junit.version>
-    <aspectj.version>1.9.24</aspectj.version>
+    <aspectj.version>1.9.27</aspectj.version>
     <allure.version>2.29.0</allure.version>
 </properties>
 
@@ -30,6 +30,12 @@
         <artifactId>aspectjweaver</artifactId>
         <version>${aspectj.version}</version>
         <scope>provided</scope>
+    </dependency>
+    <!-- Selenium WebDriver (scope compile: usado pelas Page Object Classes em src/main/java) -->
+    <dependency>
+        <groupId>org.seleniumhq.selenium</groupId>
+        <artifactId>selenium-java</artifactId>
+        <version>4.26.0</version>
     </dependency>
     <dependency>
         <groupId>com.codeborne</groupId>
@@ -72,12 +78,9 @@
                 <argLine>
                     -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
                 </argLine>
-                <systemProperties>
-                    <property>
-                        <name>allure.results.directory</name>
-                        <value>${project.build.directory}/allure-results</value>
-                    </property>
-                </systemProperties>
+                <systemPropertyVariables>
+                    <allure.results.directory>${project.build.directory}/allure-results</allure.results.directory>
+                </systemPropertyVariables>
             </configuration>
             <dependencies>
                 <dependency>

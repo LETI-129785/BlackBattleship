@@ -26,3 +26,54 @@ Product Backlog construído com base na análise funcional da aplicação web [P
 | **US10** | **Como** utilizador da plataforma, **quero** gerir a minha lista de amigos e trocar mensagens no chat, **para** comunicar e convidar outros jogadores. | O utilizador consegue aceder às secções `/en/friends` e `/en/chat` para visualizar contactos e enviar mensagens. |
 | **US11** | **Como** utilizador da plataforma, **quero** explorar a loja para adquirir avatares, emojis ou moedas virtuais, **para** personalizar o meu perfil durante as partidas. | A partir de `/en/shop` (e respetivas subsecções `/avatars`, `/emojis`, `/virtual-coins`), o utilizador visualiza os itens disponíveis para personalização. |
 | **US12** | **Como** jogador, **quero** alternar entre o Battleship e outros jogos disponíveis na plataforma, **para** experimentar diferentes modos de jogo sem sair do site. | A navegação da plataforma permite aceder diretamente a outros jogos (ex.: `/en/tic-tac-toe`, `/en/connect4`, `/en/chess`) a partir do menu/lista de jogos. |
+
+
+## Notas sobre a User stories:
+ -Na US08, para criar um torneio é preciso fazer o login em cada teste. Pelo que foi criado um email teste BattleshipLETI129785.Teste@outlook.pt com password Battleship#teste129785
+Para usar estes termos corretamente em cada run do teste, foi preciso ir a Run Configurations e em Environment variables e colocar o email e a password lá.
+
+## Comparação Selenium WebDriver vs Selenide — test suite 129785
+
+Comparação entre as duas versões da mesma bateria de testes (US03, US04, US07 e US08),
+pedida na Parte 2, passo 2, da ficha 5.
+
+| | Selenium WebDriver (Parte 1) | Selenide (Parte 2) |
+|---|---|---|
+| Localização | `src/main/java/.../UserStoryN.java` + `src/test/java/.../UserStoryNTest.java` | pacote `src/test/java/suite129785` (`pages`, `tests`, `model`) |
+| Organização | Uma Page Object por **user story** | Uma página-objeto por **página do site** (`HomePage`, `PrivateRoomPage`, `GamePage`, …), reutilizadas entre testes |
+| Localizadores | Constantes `By` | Campos `@FindBy` inicializados com `page(Classe.class)` (*Page Factory*) |
+| Linhas de código* | 586 | 508 (−13%) |
+| Esperas | 66 usos de `WebDriverWait` / `ExpectedConditions` | 0: o Selenide espera automaticamente em `click()`, `shouldBe()`, `shouldHave()` |
+| Código repetido | Cookies, nickname e pausas copiados nas 4 Page Objects (8 métodos repetidos) | Escritos uma vez em `BasePage` |
+| Gestão do browser | `new ChromeDriver()` / `driver.quit()` em cada classe de teste | `Configuration` + `closeWebDriver()` uma vez em `BaseTest` |
+| Verificações | `assertTrue` / `assertEquals` do JUnit | `shouldBe(visible)`, `shouldHave(text(...))`: esperam e falham com mensagem clara |
+| Relatórios | Só o resultado do JUnit | Allure: 22 passos `@Step` com nomes em português, e screenshot + HTML da página quando um teste falha |
+
+\* Linhas sem comentários, Javadoc nem linhas vazias.
+
+### Exemplo: esperar pelo link de convite (US03)
+
+Selenium WebDriver:
+
+```java
+private final WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
+
+wait.until(ExpectedConditions.visibilityOfElementLocated(INVITE_LINK_TEXT)).getText();
+```
+
+Selenide:
+
+```java
+@FindBy(css = ".copy-text > span")
+private SelenideElement inviteLinkText;
+
+inviteLinkText.shouldBe(visible).getText();
+```
+
+### Conclusão
+
+O Selenide torna os testes mais curtos e mais fáceis de ler, sobretudo porque trata das esperas
+automaticamente, que era a maior fonte de código repetido na versão Selenium. Com a organização
+por páginas do site, as ações comuns (cookies, nickname, menu lateral) ficam num só sítio. Se o
+site mudar, basta alterar a página-objeto correspondente. A integração com o Allure dá
+relatórios com os passos de cada teste, o que ajuda a perceber onde um teste falhou.

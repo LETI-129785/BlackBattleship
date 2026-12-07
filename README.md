@@ -8,6 +8,12 @@
 | 129785 | Guilherme Lopes |
 | 129793 | Santiago Santos |
 
+# Link do video de demonstração dos testes
+https://www.youtube.com/watch?v=ngzNCzQTQXw&feature=youtu.be
+
+Ao fazer todos os testes maven aparece Skipped: 2 no final, isto acontece porque ao fazer os testes pelo mvn não dá para configurar o login em cada teste do US08 (ver Notas sobre a User stories: que se encontra mais abaixo neste readme).
+
+
 ## Product Backlog — Battleship (Paper Games)
 
 Product Backlog construído com base na análise funcional da aplicação web [Paper Games - Battleship](https://papergames.io/en/battleship) e das páginas associadas.
@@ -27,6 +33,9 @@ Product Backlog construído com base na análise funcional da aplicação web [P
 | **US11** | **Como** utilizador da plataforma, **quero** explorar a loja para adquirir avatares, emojis ou moedas virtuais, **para** personalizar o meu perfil durante as partidas. | A partir de `/en/shop` (e respetivas subsecções `/avatars`, `/emojis`, `/virtual-coins`), o utilizador visualiza os itens disponíveis para personalização. |
 | **US12** | **Como** jogador, **quero** alternar entre o Battleship e outros jogos disponíveis na plataforma, **para** experimentar diferentes modos de jogo sem sair do site. | A navegação da plataforma permite aceder diretamente a outros jogos (ex.: `/en/tic-tac-toe`, `/en/connect4`, `/en/chess`) a partir do menu/lista de jogos. |
 
+Santiago Silva (Nº129780) Implementou as user stories - US01, US02, US05 e US06
+Guilherme Lopes (Nº129785) Implementou as user stories - US03, US04, US07 e US08
+Santiago Santos (Nº129793) Implementou as user stories - US09, US10, US11 e US12
 
 ## Notas sobre a User stories:
  -Na US08, para criar um torneio é preciso fazer o login em cada teste. Pelo que foi criado um email teste BattleshipLETI129785.Teste@outlook.pt com password Battleship#teste129785
